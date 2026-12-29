@@ -1,0 +1,14 @@
+<strings>
+    <string id="AppName">Camera Remote</string>
+    <string id="Ready">START:\ntake a photo</string>
+    <string id="ReadyTouch">Tap or START:\ntake a photo</string>
+    <string id="Sending">Sending...</string>
+    <string id="Done">Shutter\npressed</string>
+    <string id="NoCamera">Open the camera\non the phone</string>
+    <string id="Opened">Camera is open,\npress again</string>
+    <string id="NoButton">Shutter button\nnot found</string>
+    <string id="Stale">Too late,\ntry again</string>
+    <string id="NoReply">No reply from\nthe phone app</string>
+    <string id="NoPhone">Phone is not\nconnected</string>
+    <string id="SendFailed">Could not send.\nRestart\nGarmin Connect</string>
+</strings>

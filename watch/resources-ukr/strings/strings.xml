@@ -1,0 +1,14 @@
+<strings>
+    <string id="AppName">Camera Remote</string>
+    <string id="Ready">START:\nзробити фото</string>
+    <string id="ReadyTouch">Дотик або START:\nзробити фото</string>
+    <string id="Sending">Надсилаю...</string>
+    <string id="Done">Спуск\nнатиснуто</string>
+    <string id="NoCamera">Відкрий камеру\nна телефоні</string>
+    <string id="Opened">Камера відкрита,\nтисни ще раз</string>
+    <string id="NoButton">Не знайшов\nкнопку спуску</string>
+    <string id="Stale">Запізно,\nспробуй ще</string>
+    <string id="NoReply">Апка на телефоні\nне відповідає</string>
+    <string id="NoPhone">Телефон\nне підключено</string>
+    <string id="SendFailed">Не надіслалося.\nПерезапусти\nGarmin Connect</string>
+</strings>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For themed icons, which have one colour. Same outline as icon/color.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.1055"
+        android:scaleY="0.1055"
+        android:translateX="27"
+        android:translateY="27">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M90,76h64a14,14 0,0 1,14 14v18h-92v-18a14,14 0,0 1,14 -14z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M182,124L206,70Q212,56 228,56H324Q340,56 346,70L370,124H448Q500,124 500,176V404Q500,456 448,456H64Q12,456 12,404V176Q12,124 64,124ZM256,160a126,126 0,1 0,0.1 0z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M256,198a88,88 0,1 0,0.1 0z" />
+    </group>
+</vector>

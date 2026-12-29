@@ -1,0 +1,13 @@
+watch/bin/
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+developer_key*
+signing.properties
+*-signing.properties
+__pycache__/
+.DS_Store

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Camera Remote for Garmin</string>
+    <string name="source_url" translatable="false">https://github.com/fastiuk/garmin-camera-remote</string>
+    <string name="privacy_url" translatable="false">https://github.com/fastiuk/garmin-camera-remote/blob/main/PRIVACY.md</string>
+    <string name="service_summary">Presses the camera shutter from a Garmin watch</string>
+    <string name="service_description">When you press START on the watch, the app finds the shutter button of the open camera and presses it. If no camera is open, it opens one. It looks at the screen only at that moment, does nothing in other apps and has no internet access. The code is open.</string>
+    <string name="status_on">Ready. Press START on the watch: the first press opens the camera, the next one takes a photo.</string>
+    <string name="status_off">Turn on Camera Remote for Garmin in the accessibility settings so that it can press the shutter button.</string>
+    <string name="open_accessibility">Accessibility settings</string>
+    <string name="restricted_help">If Android calls the setting restricted, open App info, choose “Allow restricted settings” in the menu at the top, then come back and turn the app on.</string>
+    <string name="open_app_info">App info</string>
+    <string name="why_title">Why it needs accessibility access</string>
+    <string name="why_text">Camera Remote for Garmin uses Android’s AccessibilityService API to press the shutter button of your camera app when you press START on your Garmin watch. The watch cannot act as a Bluetooth shutter button, and Android lets one app press a button in another only this way.\n\nWhat it looks at, only at the moment you press START: which app is open and, if it is a camera app, the buttons on its screen, their names and places. That is how it finds the shutter button. If no camera is open, it opens one and looks no further.\n\nWhat happens to this data: it is used on the phone to find the button and then forgotten. Nothing is stored, collected or shared. The app has no internet access; only the result of the press goes back to the watch, through Garmin Connect.\n\nThis access is broad: an app that has it could read any screen. You do not have to take this one on trust: the code is open.</string>
+    <string name="agree">I agree</string>
+    <string name="not_now">Not now</string>
+    <string name="open_privacy">Privacy policy</string>
+    <string name="open_source">Source code on GitHub</string>
+    <string name="about">%1$s\nVersion %2$s, MIT licence</string>
+    <string name="show_icon">Show the icon in the app menu</string>
+    <string name="show_icon_help">The app works without the icon too. This screen then opens from the accessibility settings: Camera Remote for Garmin, Settings.</string>
+</resources>

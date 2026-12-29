@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- No internet, even if a library asks for it. -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <queries>
+        <package android:name="com.garmin.android.apps.connectmobile" />
+        <intent>
+            <action android:name="android.media.action.STILL_IMAGE_CAMERA" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme">
+
+        <!-- Exported for the accessibility settings, which open it as the settings of the app. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+
+        <!-- The icon in the app menu, which MainActivity can hide. Android lets it disappear
+             completely only because the app asks for no permissions. -->
+        <activity-alias
+            android:name=".Icon"
+            android:exported="true"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <service
+            android:name=".ShutterService"
+            android:exported="true"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/shutter_service" />
+        </service>
+
+        <!-- The permission is the one that only Garmin Connect holds, see GarminOnlyContext. -->
+        <receiver
+            android:name=".PromptDelivery"
+            android:exported="true"
+            android:permission="com.garmin.android.apps.connectmobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION">
+            <intent-filter>
+                <action android:name="com.garmin.android.connectiq.INCOMING_MESSAGE" />
+                <action android:name="com.garmin.android.connectiq.SEND_MESSAGE_STATUS" />
+                <action android:name="com.garmin.android.connectiq.APPLICATION_INFO" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
