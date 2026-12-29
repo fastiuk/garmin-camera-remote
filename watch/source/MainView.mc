@@ -13,9 +13,11 @@ class MainView extends WatchUi.View {
     private var _shutter as Shutter = new Shutter();
     private var _timer as Timer.Timer = new Timer.Timer();
     private var _pressed as Number = 0;
+    private var _icon as BitmapResource;
 
     function initialize() {
         View.initialize();
+        _icon = WatchUi.loadResource(Rez.Drawables.LauncherIcon) as BitmapResource;
         Communications.registerForPhoneAppMessages(method(:onPhone));
     }
 
@@ -80,14 +82,14 @@ class MainView extends WatchUi.View {
         dc.clear();
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
         var centre = Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER;
-        var layout = new Layout();
+        // Shutter presses since the app was opened.
+        var count = _shutter.count > 0 ? _shutter.count.toString() : "";
+        var layout = new Layout(dc, _icon, count);
+        dc.drawBitmap(layout.iconX - _icon.getWidth() / 2, layout.topY - _icon.getHeight() / 2,
+            _icon);
+        dc.drawText(layout.countX, layout.topY, layout.countFont, count, centre);
         var message = WatchUi.loadResource(text()) as String;
         dc.drawText(layout.width / 2, layout.textY, layout.font(dc, message), message, centre);
-        // Shutter presses since the app was opened: in the round window if the watch has one.
-        if (layout.hasWindow || _shutter.count > 0) {
-            dc.drawText(layout.countX, layout.countY, Graphics.FONT_MEDIUM,
-                _shutter.count.toString(), centre);
-        }
     }
 
     private function text() as ResourceId {

@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
-    <iq:application id="dc30df637b1a4fcd94587127e1d75809" type="watch-app" name="@Strings.AppName" entry="SpuskApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="1.4.0" version="1.0.0">
+    <iq:application id="dc30df637b1a4fcd94587127e1d75809" type="watch-app" name="@Strings.AppName" entry="SpuskApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="1.4.0" version="1.1.0">
         <iq:products>
             <iq:product id="approachs50"/>
             <iq:product id="approachs60"/>
