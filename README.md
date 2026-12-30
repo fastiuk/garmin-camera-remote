@@ -23,8 +23,8 @@ photo. It works with the camera app you already have.
 
 You need both parts, a phone with Android 13 or newer and Garmin Connect on it.
 
-1. **Watch:** Camera Remote from the Connect IQ Store. *The app is waiting for Garmin's review;
-   the link will be here once it is published.*
+1. **Watch:** install [Camera Remote](https://apps.garmin.com/apps/4541ccd4-6105-47d1-99d6-9a745646686e)
+   from the Connect IQ Store.
 2. **Phone:** download `camera-remote-for-garmin.apk` from the
    [latest release](https://github.com/fastiuk/garmin-camera-remote/releases/latest) and open it.
 3. Open Camera Remote for Garmin on the phone, read what it does and agree, then turn it on in the
