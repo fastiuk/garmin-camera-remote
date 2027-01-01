@@ -12,6 +12,12 @@
 Press START on a Garmin watch to open the camera on an Android phone, press it again to take a
 photo. It works with the camera app you already have.
 
+| Get it | |
+|---|---|
+| **Watch** | [Camera Remote in the Connect IQ Store](https://apps.garmin.com/apps/4541ccd4-6105-47d1-99d6-9a745646686e) |
+| **Phone, from GitHub** | [camera-remote-for-garmin.apk in the latest release](https://github.com/fastiuk/garmin-camera-remote/releases/latest) |
+| **Phone, from Google Play** (beta) | 1. [Join the testers group](https://groups.google.com/g/camera-remote-for-garmin-testers) 2. [Join the test and install the app](https://play.google.com/apps/testing/io.github.fastiuk.spusk) |
+
 - **No strange companion app.** The phone part is a few hundred lines of code, all of it here.
 - **No Android permissions**, not even internet access. No ads, no accounts, no tracking.
 - **Works with your camera app**, so photos come out as they always do.
@@ -25,14 +31,22 @@ You need both parts, a phone with Android 13 or newer and Garmin Connect on it.
 
 1. **Watch:** install [Camera Remote](https://apps.garmin.com/apps/4541ccd4-6105-47d1-99d6-9a745646686e)
    from the Connect IQ Store.
-2. **Phone:** download `camera-remote-for-garmin.apk` from the
-   [latest release](https://github.com/fastiuk/garmin-camera-remote/releases/latest) and open it.
+2. **Phone**, one of the two:
+   - **GitHub:** download `camera-remote-for-garmin.apk` from the
+     [latest release](https://github.com/fastiuk/garmin-camera-remote/releases/latest) and open it.
+   - **Google Play:** sign in and [join the testers group](https://groups.google.com/g/camera-remote-for-garmin-testers),
+     then [join the test](https://play.google.com/apps/testing/io.github.fastiuk.spusk) and
+     install the app. Use the same Google account for both.
 3. Open Camera Remote for Garmin on the phone, read what it does and agree, then turn it on in the
    accessibility settings.
 
 If Android calls the setting restricted, open App info for the app, choose "Allow restricted
 settings" in the menu at the top and try again. Android asks for this when an app does not come
 from a store.
+
+The app is new on Google Play. Under Google's rules it can open to everyone there only after a beta
+test with at least 12 testers for 14 days in a row, so please stay in the test. Both builds have the
+same signature, so you can go from one to the other without removing the app.
 
 The icon can be hidden from the app menu. The app keeps working, and its screen then opens from its
 page in the accessibility settings.
